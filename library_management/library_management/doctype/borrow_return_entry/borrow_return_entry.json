@@ -2,7 +2,7 @@
  "actions": [],
  "allow_rename": 1,
  "autoname": "prompt",
- "creation": "2025-11-20 15:27:46.517233",
+ "creation": "2025-11-26 11:14:57.908146",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
@@ -16,7 +16,7 @@
   "amended_from",
   "member_email",
   "fine",
-  "over_due__in_days"
+  "over_due_in_days"
  ],
  "fields": [
   {
@@ -81,15 +81,15 @@
    "label": "Fine"
   },
   {
-   "fieldname": "over_due__in_days",
-   "fieldtype": "Data",
+   "fieldname": "over_due_in_days",
+   "fieldtype": "Int",
    "label": "Over Due ( In Days)"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-11-24 17:19:33.411694",
+ "modified": "2025-11-27 10:59:28.376041",
  "modified_by": "Administrator",
  "module": "Library Management",
  "name": "Borrow Return Entry",

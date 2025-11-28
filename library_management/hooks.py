@@ -144,6 +144,13 @@ app_license = "mit"
 # 		"on_trash": "method"
 # 	}
 # }
+# doc_events = {
+#     "Borrow Return Entry": {
+#         "validate": "library_management.library_management.doctype.borrow_return_entry.borrow_return_entry.BorrowReturnEntry.validate"
+#     }
+# }
+
+
 
 # Scheduled Tasks
 # ---------------
